@@ -13,7 +13,7 @@ resource "aws_security_group" "main" {
   name        = local.sg_name
   description = local.sg_name
   vpc_id      = var.vpc_id
-  tags = merge(local.tags, {name = local.sg_name}
+  tags = merge(local.tags, {name = local.sg_name})
 
 
     ingress {
